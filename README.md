@@ -322,6 +322,7 @@ Greek record labels:
    * 🟧 [https://free-ebooks.gr/ - Παιδικά (children)](https://free-ebooks.gr/tag/16)
 * 🟥 https://taexeiola.blogspot.com/
 * 🟥 [Project Gutenberg - Greek](https://www.gutenberg.org/browse/languages/el)
+* 🟥 [Library of Alexandria](https://libraryofalexandria.com/collections/ancient-greek-literature) - 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial. Includes ancient Greek literature.
 
 ## 🎮 Interactive
 
