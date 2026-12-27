@@ -343,6 +343,7 @@ Greek record labels:
 * ⬛ [Memrise](https://app.memrise.com/courses/english/greek/)
 * ⬛ [Clozemaster](https://www.clozemaster.com/l/ell-eng)
 * ⬛ [Rimata](https://rimata.app/)
+* ⬛ [Beeblio](https://beebl.io/) - Reader that generates stories and dialogues from words you know, with a few new words each time; tap a word for its meaning and audio; saved words go into spaced repetition; paste your own text to grade or simplify it.
 
 ### Open Courses
 
